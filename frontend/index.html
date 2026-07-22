@@ -3,73 +3,315 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Rahul | Software Developer</title>
+    <title>Rahul | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
-    <!-- Links Font Awesome icons for the header links -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Force container flexibility to fix overlapping bugs */
+        .contact-section {
+            padding: 60px 20px !important;
+            height: auto !important;
+            min-height: 100vh;
+        }
+        .contact-card {
+            height: auto !important;
+            margin-bottom: 40px !important;
+            box-sizing: border-box;
+        }
+        
+        /* Modernized Form Layout Block */
+        .query-container {
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 30px;
+            background-color: #111827; /* Deep card background */
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+            box-sizing: border-box;
+        }
+        .query-container h3 {
+            margin-top: 0;
+            margin-bottom: 25px;
+            text-align: center;
+            font-size: 22px;
+            color: #ffffff;
+        }
+        .embedded-form-group {
+            margin-bottom: 20px;
+            text-align: left;
+        }
+        .embedded-form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            font-size: 14px;
+            color: #e5e7eb;
+        }
+        .embedded-form-group input, 
+        .embedded-form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 8px;
+            box-sizing: border-box;
+            font-family: 'Sora', sans-serif;
+            font-size: 14px;
+            background-color: #ffffff; /* Clear text clarity block */
+            color: #111827;
+            transition: border-color 0.2s;
+        }
+        .embedded-form-group input:focus, 
+        .embedded-form-group textarea:focus {
+            outline: none;
+            border-color: #00b4d8;
+        }
+        .form-submit-btn {
+            width: 100%;
+            padding: 14px;
+            background-color: #00b4d8;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: 700;
+            cursor: pointer;
+            font-family: 'Sora', sans-serif;
+            transition: background-color 0.2s, transform 0.1s;
+        }
+        .form-submit-btn:hover {
+            background-color: #0077b6;
+        }
+        .form-submit-btn:active {
+            transform: scale(0.99);
+        }
+        .form-submit-btn:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+        }
+        #formStatusMessage {
+            margin-top: 15px;
+            text-align: center;
+            font-weight: 600;
+            font-size: 14px;
+        }
+    </style>
 </head>
 <body>
+    <header>
+        <nav>
+            <div class="logo">@Krd</div>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#tech-stack">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#certificates">Certificates</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button id="theme-toggle" class="toggle-btn">🌙</button>
+        </nav>
+    </header>
 
-    <!-- Navigation Header matching the top of image_b60cd4.jpg -->
-    <nav class="navbar">
-        <div class="nav-brand">@Rahul</div>
-        <div class="nav-links">
-            <a href="#about">About</a>
-            <a href="#skills">Tech</a>
-            <a href="#projects">Projects</a>
-        </div>
-        <div class="nav-socials">
-            <a href="https://linkedin.com" target="_blank"><i class="fab fa-linkedin"></i></a>
-            <a href="https://github.com" target="_blank"><i class="fab fa-github"></i></a>
-            <a href="mailto:your-email@example.com"><i class="fas fa-envelope"></i></a>
-            <button id="theme-toggle"><i class="fas fa-moon"></i></button>
-        </div>
-    </nav>
-
-    <!-- Main Content Container -->
-    <main class="container">
+    <!-- ABOUT SECTION -->
+    <section id="about" class="section plain-about">
+        <h1 class="hero-name">Hola, Rahul here</h1>
+        <h2 class="hero-title">About Me</h2>
+        <hr class="hero-divider">
         
-        <!-- Hero Intro Section matching the main layout of image_b60cd4.jpg -->
-        <section id="hero" class="hero-section">
-            <h1 class="hero-text">
-                Hi, I'm <span class="highlight-text">Rahul</span> a passionate software developer.
-            </h1>
-            <p class="hero-subtext">
-                Building responsive full-stack applications and learning modern web architecture. Stick around to see some of my work.
-            </p>
-            <a href="#projects" class="hero-btn">See my latest projects</a>
-        </section>
+        <p class="hero-text">
+            I am a B.Tech AIML student passionate about building modern web applications and AI-powered solutions that create real-world impact. My interests lie in Full-Stack Development, Machine Learning, and Software Engineering, where I enjoy transforming ideas into intuitive, scalable, and user-friendly applications. I continuously enhance my skills through hands-on projects, internships, and exploring emerging technologies. With a growth mindset and a strong problem-solving approach, I aspire to contribute as a Software Engineer or AI Engineer, developing innovative solutions that improve people's everyday lives.
+        </p>
 
-        <!-- Tech/Skills Section -->
-        <section id="skills" class="section">
-            <h2>Tech Stack</h2>
-            <div class="skills-grid">
-                <span class="skill-badge">HTML5</span>
-                <span class="skill-badge">CSS3</span>
-                <span class="skill-badge">JavaScript</span>
-                <span class="skill-badge">Git & GitHub</span>
-                <span class="skill-badge">Node.js</span>
-            </div>
-        </section>
+        <div class="hero-buttons">
+            <a href="Rahul_resume-1.pdf" download="Rahul_Resume.pdf" class="btn btn-primary">Download Resume</a>
+            <a href="#projects" class="btn btn-secondary">View Projects</a>
+        </div>
+    </section>
 
-        <!-- Projects Section -->
-        <section id="projects" class="section">
-            <h2>Projects</h2>
-            <div class="projects-grid">
-                <div class="project-card">
-                    <h3>Personal Portfolio</h3>
-                    <p>A full-stack portfolio constructed to showcase skills, manage projects via an interactive interface, and log internship tasks.</p>
-                    <div class="project-tags">
-                        <span>HTML</span>
-                        <span>CSS</span>
-                        <span>JS</span>
-                    </div>
+    <!-- TECH STACK SECTION -->
+    <section id="tech-stack" class="section">
+        <h2 class="section-title">Technical Stacks</h2>
+        <div class="tech-container">
+            <div class="tech-category">
+                <h3>Languages</h3>
+                <div class="badges">
+                    <span class="badge lang">Python</span>
+                    <span class="badge lang">JavaScript</span>
+                    <span class="badge lang">SQL</span>
                 </div>
             </div>
-        </section>
+            <div class="tech-category">
+                <h3>Frontend</h3>
+                <div class="badges">
+                    <span class="badge front">HTML</span>
+                    <span class="badge front">CSS</span>
+                    <span class="badge front">React</span>
+                </div>
+            </div>
+            <div class="tech-category">
+                <h3>Backend</h3>
+                <div class="badges">
+                    <span class="badge back">Node.js</span>
+                    <span class="badge back">Express</span>
+                </div>
+            </div>
+            <div class="tech-category">
+                <h3>Database</h3>
+                <div class="badges">
+                    <span class="badge db">MongoDB</span>
+                    <span class="badge db">MySQL</span>
+                </div>
+            </div>
+            <div class="tech-category">
+                <h3>AI / ML</h3>
+                <div class="badges">
+                    <span class="badge ai">NumPy</span>
+                    <span class="badge ai">Pandas</span>
+                    <span class="badge ai">Scikit-Learn</span>
+                </div>
+            </div>
+            <div class="tech-category">
+                <h3>Tools</h3>
+                <div class="badges">
+                    <span class="badge tools">Git</span>
+                    <span class="badge tools">GitHub</span>
+                    <span class="badge tools">VS Code</span>
+                </div>
+            </div>
+        </div>
+    </section>
 
-    </main>
+    <!-- PROJECTS SECTION -->
+    <section id="projects" class="section">
+        <h2 class="section-title">Projects</h2>
+        <div class="project-grid"></div>
+    </section>
 
+    <!-- CERTIFICATES SECTION -->
+    <section id="certificates" class="section">
+        <h2 class="section-title">Certifications</h2>
+        <div class="cert-grid">
+            <a href="https://www.linkedin.com/posts/kottani-rahul-durgesh-5bb510293_machinelearning-ai-devtown-share-7479411774249680896-xCmu/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEcWwF8BB1lPRvyuaq1L5XTngwmQupQAQWE" target="_blank" class="cert-card">
+                🏅 Machine Learning Bootcamp
+            </a>
+            <a href="https://www.linkedin.com/posts/kottani-rahul-durgesh-5bb510293_internship-rinl-vizagsteel-share-7478705013788139521-vruS/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEcWwF8BB1lPRvyuaq1L5XTngwmQupQAQWE" target="_blank" class="cert-card">
+                🏅 RINL Internship
+            </a>
+            <a href="https://www.linkedin.com/in/kottani-rahul-durgesh-5bb510293" target="_blank" class="cert-card">
+                🏅 Python Skill Rack
+            </a>
+            <a href="https://www.linkedin.com/posts/kottani-rahul-durgesh-5bb510293_deloitte-forage-certification-data-analytics-ugcPost-7479914483180552192-716_/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEcWwF8BB1lPRvyuaq1L5XTngwmQupQAQWE" target="_blank" class="cert-card">
+                🏅 Deloitte Data Analysis
+            </a>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="section contact-section">
+        <h2 class="section-title contact-title">Contact Me</h2>
+        
+        <div class="contact-card">
+            <p class="contact-lead">I'm always open to discussing new opportunities, full-stack projects, or AI/ML collaborations!</p>
+            <div class="contact-details">
+                <p>📧 Email: <a href="mailto:rahulkottani@gmail.com">rahulkottani@gmail.com</a></p>
+                <p>💼 LinkedIn: <a href="https://www.linkedin.com/in/kottani-rahul-durgesh-5bb510293/" target="_blank">linkedin.com/in/rahulkottani</a></p>
+                <p>💻 GitHub: <a href="https://github.com/rahulkottani" target="_blank">github.com/rahulkottani</a></p>
+            </div>
+        </div>
+
+        <div class="query-container">
+            <form id="outsiderContactForm">
+                <h3>Drop a Query</h3>
+                
+                <div class="embedded-form-group">
+                    <label for="formName">Name</label>
+                    <input type="text" id="formName" required placeholder="Your Name">
+                </div>
+                
+                <div class="embedded-form-group">
+                    <label for="formEmail">Email</label>
+                    <input type="email" id="formEmail" required placeholder="your.email@example.com">
+                </div>
+                
+                <div class="embedded-form-group">
+                    <label for="formSubject">Subject</label>
+                    <input type="text" id="formSubject" placeholder="What's this about?">
+                </div>
+                
+                <div class="embedded-form-group">
+                    <label for="formMessage">Message</label>
+                    <textarea id="formMessage" required placeholder="Type your message here..."></textarea>
+                </div>
+                
+                <button type="submit" id="formSubmitBtn" class="form-submit-btn">Submit Query</button>
+                <div id="formStatusMessage"></div>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER SECTION -->
+    <footer class="portfolio-footer">
+        <hr class="footer-divider">
+        <p>&copy; 2026 Rahul. Built with passion & minimal code.</p>
+    </footer>
+
+    <!-- MAIN SCRIPT LINK FOR THEME TOGGLE / INTERACTION -->
     <script src="script.js"></script>
+
+    <!-- FORM DISPATCH PIPELINE LOGIC -->
+    <script>
+        document.getElementById('outsiderContactForm').addEventListener('submit', async (e) => {
+            e.preventDefault();
+
+            const statusMessage = document.getElementById('formStatusMessage');
+            const submitBtn = document.getElementById('formSubmitBtn');
+
+            const queryPayload = {
+                name: document.getElementById('formName').value,
+                email: document.getElementById('formEmail').value,
+                subject: document.getElementById('formSubject').value || "General Inquiry",
+                message: document.getElementById('formMessage').value
+            };
+
+            submitBtn.textContent = "Sending Query...";
+            submitBtn.disabled = true;
+            statusMessage.textContent = "";
+
+            // Dynamic backend location check (local vs cloud deployment)
+           const BACKEND_URL = window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1'
+    ? 'http://localhost:5000'
+    : 'https://rahul-portfolio-backend.onrender.com'; // 👈 Replace with your real live Render link! // Replace with your Render URL when deployed
+
+            try {
+                const networkResponse = await fetch(`${BACKEND_URL}/api/contact`, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify(queryPayload)
+                });
+
+                const parsedData = await networkResponse.json();
+
+                if (networkResponse.ok) {
+                    statusMessage.style.color = "#2a9d8f"; 
+                    statusMessage.textContent = "🎉 " + parsedData.message;
+                    document.getElementById('outsiderContactForm').reset();
+                } else {
+                    statusMessage.style.color = "#e76f51";
+                    statusMessage.textContent = "❌ " + (parsedData.error || "Failed to submit query.");
+                }
+            } catch (networkError) {
+                console.error("Pipeline failure connection drop:", networkError);
+                statusMessage.style.color = "#e76f51";
+                statusMessage.textContent = "❌ Network error. Make sure your server background process is online!";
+            } finally {
+                submitBtn.textContent = "Submit Query";
+                submitBtn.disabled = false;
+            }
+        });
+    </script>
 </body>
 </html>
